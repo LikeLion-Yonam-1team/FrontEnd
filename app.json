@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "MWH Collab (FE1)",
+    "slug": "mwh-collab-fe1",
+    "scheme": "mwhcollab",
+    "version": "1.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "automatic",
+    "plugins": ["expo-router"],
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
